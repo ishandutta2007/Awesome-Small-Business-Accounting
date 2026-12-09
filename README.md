@@ -66,126 +66,126 @@ This repository tracks notable **commercial SaaS/hosted platforms** and **open-s
 
 ## 🧩 Open-Source GitHub Projects
 
-*Sorted descending by verified GitHub star count. Click any star badge to open that repository's stargazers page.*
+*Sorted descending by verified GitHub Stars_Count. Click any Stars_Badge to open that repository's stargazers page.*
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code/open-source workflow automation platform used to sync Stripe/Shopify payouts into accounting ledgers, automate overdue invoice reminders, and route receipts.
 
-- **[Odoo (Accounting &amp; Invoicing Suite)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (Accounting &amp; Invoicing Suite)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite offering AI-assisted invoice digitization, automated bank feed synchronization, smart reconciliation rules, and localized tax reporting.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source BI and analytics platform for connecting directly to accounting SQL databases to build custom cash runway, AR aging, and margin dashboards.
 
-- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Self-hosted open-source document management system with OCR and automated tagging—essential for digitizing and archiving receipts, supplier bills, and bank statements.
 
-- **[Hyperswitch](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   Open-source composable payments switch and reconciliation platform helping growing businesses unify multi-gateway payouts and reduce payment operations overhead.
 
-- **[ERPNext (Frappe Accounting)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (Frappe Accounting)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive open-source ERP featuring full double-entry accounting, multi-company ledgers, automated bank reconciliation, GST/VAT localization, and financial statements.
 
-- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub_Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
   Local-first, privacy-focused open-source financial management and budgeting tool supporting SimpleFIN/GoCardless bank sync, multi-account reconciliation, and reporting.
 
-- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Self-hosted double-entry financial manager featuring rule-based transaction automation, multi-currency accounts, budgets, and detailed cash flow reporting.
 
-- **[Sure (formerly Maybe Finance)](https://github.com/we-promise/sure)** [![GitHub stars](https://img.shields.io/github/stars/we-promise/sure?style=social&color=white)](https://github.com/we-promise/sure/stargazers)  
+- **[Sure (formerly Maybe Finance)](https://github.com/we-promise/sure)** [![GitHub_Stars](https://img.shields.io/github/stars/we-promise/sure?style=social&color=white)](https://github.com/we-promise/sure/stargazers)  
   Open-source self-hosted personal and micro-business finance tracker offering multi-account balances, transaction categorization, and cash flow analytics.
 
-- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub_Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
   High-performance distributed financial transactions database engineered specifically for mission-critical double-entry accounting ledgers at scale.
 
-- **[Midday](https://github.com/midday-ai/midday)** [![GitHub stars](https://img.shields.io/github/stars/midday-ai/midday?style=social&color=white)](https://github.com/midday-ai/midday/stargazers)  
+- **[Midday](https://github.com/midday-ai/midday)** [![GitHub_Stars](https://img.shields.io/github/stars/midday-ai/midday?style=social&color=white)](https://github.com/midday-ai/midday/stargazers)  
   Open-source financial OS for freelancers and small businesses combining invoicing, time tracking, bank/receipt reconciliation, vault storage, and financial insights.
 
-- **[Lago](https://github.com/getlago/lago)** [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+- **[Lago](https://github.com/getlago/lago)** [![GitHub_Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
   Open-source metering, subscription billing, automated invoicing, and revenue analytics engine built for SaaS and API-driven small businesses.
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Popular open-source invoicing, quoting, expense tracking, and time-billing platform supporting 40+ payment gateways, recurring invoices, and branded client portals.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Leading free, open-source online accounting software built on Laravel featuring double-entry bookkeeping, client portals, invoicing, expenses, and an extensible app marketplace.
 
-- **[IDURAR ERP &amp; CRM](https://github.com/idurar/idurar-erp-crm)** [![GitHub stars](https://img.shields.io/github/stars/idurar/idurar-erp-crm?style=social&color=white)](https://github.com/idurar/idurar-erp-crm/stargazers)  
+- **[IDURAR ERP &amp; CRM](https://github.com/idurar/idurar-erp-crm)** [![GitHub_Stars](https://img.shields.io/github/stars/idurar/idurar-erp-crm?style=social&color=white)](https://github.com/idurar/idurar-erp-crm/stargazers)  
   Full-stack Node.js and React open-source ERP/CRM suite featuring customer invoicing, quotes, payments, and expense management for small businesses.
 
-- **[Ever Gauzy](https://github.com/ever-co/ever-gauzy)** [![GitHub stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
+- **[Ever Gauzy](https://github.com/ever-co/ever-gauzy)** [![GitHub_Stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
   Open-source business management platform uniting ERP, CRM, invoicing, expense tracking, payroll, and billable time tracking for agencies and SMBs.
 
-- **[Crater](https://github.com/crater-invoice-inc/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice-inc/crater?style=social&color=white)](https://github.com/crater-invoice-inc/crater/stargazers)  
+- **[Crater](https://github.com/crater-invoice-inc/crater)** [![GitHub_Stars](https://img.shields.io/github/stars/crater-invoice-inc/crater?style=social&color=white)](https://github.com/crater-invoice-inc/crater/stargazers)  
   Self-hosted open-source web and mobile invoicing and expense-tracking app designed for freelancers and small businesses (FreshBooks/Wave alternative).
 
-- **[Dolibarr ERP &amp; CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP &amp; CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   All-in-one open-source ERP and CRM for SMBs providing customizable charts of accounts, bank reconciliation, customer/vendor invoicing, inventory, and tax journals.
 
-- **[Beancount](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+- **[Beancount](https://github.com/beancount/beancount)** [![GitHub_Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
   Programmatic plain-text double-entry accounting language designed for Git-versioned SMB ledgers, balance sheets, strict validation, and tax reports.
 
-- **[ezBookkeeping](https://github.com/mayswind/ezbookkeeping)** [![GitHub stars](https://img.shields.io/github/stars/mayswind/ezbookkeeping?style=social&color=white)](https://github.com/mayswind/ezbookkeeping/stargazers)  
+- **[ezBookkeeping](https://github.com/mayswind/ezbookkeeping)** [![GitHub_Stars](https://img.shields.io/github/stars/mayswind/ezbookkeeping?style=social&color=white)](https://github.com/mayswind/ezbookkeeping/stargazers)  
   Lightweight, self-hosted open-source bookkeeping app with mobile-friendly UI, multi-account ledgers, recurring transactions, and CSV/QIF export.
 
-- **[Ledger](https://github.com/ledger/ledger)** [![GitHub stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers)  
+- **[Ledger](https://github.com/ledger/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers)  
   Original high-speed command-line double-entry plain-text accounting engine supporting arbitrary currencies, commodities, and instant financial reporting.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Open-source subscription billing, recurring invoicing, and payment orchestration platform suited for high-volume SMB SaaS and membership businesses.
 
-- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Open-source team time tracking and billable hour exports that feed directly into client invoicing and project profitability workflows.
 
-- **[Frappe Books](https://github.com/frappe/books)** [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers)  
+- **[Frappe Books](https://github.com/frappe/books)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers)  
   Free, offline-first desktop double-entry accounting and invoicing application built specifically for freelancers and small businesses with zero subscription lock-in.
 
-- **[hledger](https://github.com/hledgerorg/hledger)** [![GitHub stars](https://img.shields.io/github/stars/hledgerorg/hledger?style=social&color=white)](https://github.com/hledgerorg/hledger/stargazers)  
+- **[hledger](https://github.com/hledgerorg/hledger)** [![GitHub_Stars](https://img.shields.io/github/stars/hledgerorg/hledger?style=social&color=white)](https://github.com/hledgerorg/hledger/stargazers)  
   Fast, cross-platform plain-text double-entry accounting tool offering CLI, terminal, and web interfaces for auditable SMB bookkeeping and bank CSV/OFX reconciliation.
 
-- **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
+- **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub_Stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
   Established, feature-rich desktop double-entry accounting software (open-source equivalent to QuickBooks Desktop &amp; Sage 50) supporting AR/AP ledgers, scheduled transactions, and OFX/QIF imports.
 
-- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   Modern, sleek open-source double-entry accounting and financial management application offering real-time P&amp;L/balance sheets, multi-currency ledgers, and bank reconciliation.
 
-- **[InvoicePlane](https://github.com/InvoicePlane/InvoicePlane)** [![GitHub stars](https://img.shields.io/github/stars/InvoicePlane/InvoicePlane?style=social&color=white)](https://github.com/InvoicePlane/InvoicePlane/stargazers)  
+- **[InvoicePlane](https://github.com/InvoicePlane/InvoicePlane)** [![GitHub_Stars](https://img.shields.io/github/stars/InvoicePlane/InvoicePlane?style=social&color=white)](https://github.com/InvoicePlane/InvoicePlane/stargazers)  
   Self-hosted open-source application for managing quotes, invoices, clients, and payments with customizable PDF templates and tax rate configurations.
 
-- **[Fava (Beancount Web UI)](https://github.com/beancount/fava)** [![GitHub stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers)  
+- **[Fava (Beancount Web UI)](https://github.com/beancount/fava)** [![GitHub_Stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers)  
   Interactive web interface for Beancount plain-text ledgers providing visual P&amp;L statements, balance sheets, cash flow charts, and ledger querying.
 
-- **[Money Manager Ex](https://github.com/moneymanagerex/moneymanagerex)** [![GitHub stars](https://img.shields.io/github/stars/moneymanagerex/moneymanagerex?style=social&color=white)](https://github.com/moneymanagerex/moneymanagerex/stargazers)  
+- **[Money Manager Ex](https://github.com/moneymanagerex/moneymanagerex)** [![GitHub_Stars](https://img.shields.io/github/stars/moneymanagerex/moneymanagerex?style=social&color=white)](https://github.com/moneymanagerex/moneymanagerex/stargazers)  
   Cross-platform open-source desktop finance manager supporting multi-currency accounts, budgeting, cash flow forecasting, and SQLite-backed portability.
 
-- **[FOSSBilling](https://github.com/FOSSBilling/FOSSBilling)** [![GitHub stars](https://img.shields.io/github/stars/FOSSBilling/FOSSBilling?style=social&color=white)](https://github.com/FOSSBilling/FOSSBilling/stargazers)  
+- **[FOSSBilling](https://github.com/FOSSBilling/FOSSBilling)** [![GitHub_Stars](https://img.shields.io/github/stars/FOSSBilling/FOSSBilling?style=social&color=white)](https://github.com/FOSSBilling/FOSSBilling/stargazers)  
   Free, open-source client billing, automated invoicing, and recurring service management platform for hosting providers and digital service SMBs.
 
-- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   API-first programmable double-entry financial ledger suited for automated payment reconciliation, multi-party fund flows, and audit trails.
 
-- **[Apache OFBiz](https://github.com/apache/ofbiz-framework)** [![GitHub stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers)  
+- **[Apache OFBiz](https://github.com/apache/ofbiz-framework)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers)  
   Mature Apache top-level enterprise automation suite with comprehensive general ledger, accounts receivable/payable, fixed assets, and multi-currency accounting.
 
-- **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
+- **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub_Stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
   Clean, modern self-hosted invoicing and client billing platform built on Symfony with recurring billing, quotes, and payment gateway integrations.
 
-- **[LedgerSMB](https://github.com/ledgersmb/LedgerSMB)** [![GitHub stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
+- **[LedgerSMB](https://github.com/ledgersmb/LedgerSMB)** [![GitHub_Stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
   Enterprise-grade PostgreSQL-backed open-source ERP and double-entry accounting system featuring strict auditability, separation of duties, batch payments, and multi-currency ledgers.
 
-- **[FacturaScripts](https://github.com/NeoRazorX/facturascripts)** [![GitHub stars](https://img.shields.io/github/stars/NeoRazorX/facturascripts?style=social&color=white)](https://github.com/NeoRazorX/facturascripts/stargazers)  
+- **[FacturaScripts](https://github.com/NeoRazorX/facturascripts)** [![GitHub_Stars](https://img.shields.io/github/stars/NeoRazorX/facturascripts?style=social&color=white)](https://github.com/NeoRazorX/facturascripts/stargazers)  
   Modern open-source ERP and accounting software written in PHP featuring fast invoicing, accounting journals, inventory tracking, and tax summaries.
 
-- **[India Compliance (Frappe / ERPNext)](https://github.com/resilient-tech/india-compliance)** [![GitHub stars](https://img.shields.io/github/stars/resilient-tech/india-compliance?style=social&color=white)](https://github.com/resilient-tech/india-compliance/stargazers)  
+- **[India Compliance (Frappe / ERPNext)](https://github.com/resilient-tech/india-compliance)** [![GitHub_Stars](https://img.shields.io/github/stars/resilient-tech/india-compliance?style=social&color=white)](https://github.com/resilient-tech/india-compliance/stargazers)  
   Open-source Indian GST e-Invoicing (IRN), e-Waybills, and automated GSTR reconciliation module built natively for ERPNext.
 
-- **[Tryton](https://github.com/tryton/tryton)** [![GitHub stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
+- **[Tryton](https://github.com/tryton/tryton)** [![GitHub_Stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
   Modular three-tier open-source business platform featuring rigorous double-entry bookkeeping, analytic cost accounting, and asset depreciation.
 
-- **[KMyMoney](https://github.com/KDE/kmymoney)** [![GitHub stars](https://img.shields.io/github/stars/KDE/kmymoney?style=social&color=white)](https://github.com/KDE/kmymoney/stargazers)  
+- **[KMyMoney](https://github.com/KDE/kmymoney)** [![GitHub_Stars](https://img.shields.io/github/stars/KDE/kmymoney?style=social&color=white)](https://github.com/KDE/kmymoney/stargazers)  
   Mature desktop open-source double-entry finance manager supporting multi-currency ledgers, online banking (HBCI/OFX), investment tracking, and reconciliation wizards.
 
-- **[FrontAccounting](https://github.com/FrontAccountingERP/FA)** [![GitHub stars](https://img.shields.io/github/stars/FrontAccountingERP/FA?style=social&color=white)](https://github.com/FrontAccountingERP/FA/stargazers)  
+- **[FrontAccounting](https://github.com/FrontAccountingERP/FA)** [![GitHub_Stars](https://img.shields.io/github/stars/FrontAccountingERP/FA?style=social&color=white)](https://github.com/FrontAccountingERP/FA/stargazers)  
   Lightweight, web-based open-source ERP and double-entry accounting system tailored for small businesses covering general ledger, AR/AP, inventory, and manufacturing.
 
 ---
@@ -195,15 +195,15 @@ This repository tracks notable **commercial SaaS/hosted platforms** and **open-s
 Contributions are warmly welcome! 🎉 Please follow the [Awesome-Awesome-Awesome](https://github.com/ishandutta2007/Awesome-Awesome-Awesome) curation spirit:
 
 1. **Fork** this repository and create a dedicated feature branch.
-2. **Keep entries factual**—include official URLs, verified starting prices/free-tier limits (for SaaS), or accurate GitHub repository links with star badges (for OSS).
-3. **Preserve table &amp; list sort orders** (SaaS sorted descending by company revenue/valuation; Open-Source sorted descending by GitHub stars).
+2. **Keep entries factual**—include official URLs, verified starting prices/free-tier limits (for SaaS), or accurate GitHub repository links with Stars_Badges (for OSS).
+3. **Preserve table &amp; list sort orders** (SaaS sorted descending by company revenue/valuation; Open-Source sorted descending by GitHub_Stars).
 4. **Open a Pull Request** with a concise summary of what you added or updated.
 
 ---
 
 ## ⚠️ Disclaimer
 
-All pricing, promotional offers, free-tier quotas, trial durations, company financial metrics, and GitHub star counts are compiled from publicly available vendor documentation, financial disclosures, and GitHub metadata as of **December 2026** and are subject to change. Always confirm current terms directly on each provider's official website before making purchasing or compliance decisions. This repository is for informational purposes only and does not constitute accounting, tax, or legal advice.
+All pricing, promotional offers, free-tier quotas, trial durations, company financial metrics, and GitHub Stars_Counts are compiled from publicly available vendor documentation, financial disclosures, and GitHub metadata as of **December 2026** and are subject to change. Always confirm current terms directly on each provider's official website before making purchasing or compliance decisions. This repository is for informational purposes only and does not constitute accounting, tax, or legal advice.
 
 ---
 
